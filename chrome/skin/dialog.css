@@ -1,4 +1,5 @@
 #timer-window
 {
  -moz-appearance: dialog;
+ appearance: dialog;
 }
